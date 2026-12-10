@@ -17,7 +17,7 @@ pipeline {
         APP_IMG    = "notes-app:${BUILD_NUMBER}"             // app image, tagged with build number
         TEST_IMG   = "notes-selenium:${BUILD_NUMBER}"        // selenium test image
         DB_PASS    = 'rootpass'                              // demo only - use Jenkins Credentials in production
-        EMAIL_TO   = 'CHANGE_ME@gmail.com'                   // <-- PUT YOUR EMAIL HERE
+        EMAIL_TO   = 'mazharafzal035@gmail.com'                   // <-- PUT YOUR EMAIL HERE
     }
 
     stages {
